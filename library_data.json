@@ -1,0 +1,34 @@
+{
+    "books": {
+        "41": {
+            "title": "python",
+            "author": "ankita",
+            "isbn": "41",
+            "total_copies": 5,
+            "available_copies": 5,
+            "borrowed_by": {}
+        },
+        "100": {
+            "title": "abc",
+            "author": "xyz",
+            "isbn": "100",
+            "total_copies": 5,
+            "available_copies": 5,
+            "borrowed_by": {}
+        }
+    },
+    "members": {
+        "1": {
+            "name": "ankita simkhada",
+            "email": "ankitasimkhada@gmail.com",
+            "member_id": "1",
+            "borrowed_books": []
+        },
+        "41": {
+            "name": "ankita",
+            "email": "ank@gmail.com",
+            "member_id": "41",
+            "borrowed_books": []
+        }
+    }
+}
